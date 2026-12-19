@@ -5,41 +5,38 @@
 **Структура плагина:**
 
 FCore
-├── config.yml # Основной конфиг
+├── config.yml                  # Основной конфиг
 ├── lang/
-│ ├── ru.yml # Русский язык
-│ └── en.yml # Английский язык
+│   ├── ru.yml                  # Русский язык
+│   └── en.yml                  # Английский язык
 ├── privileges/
-│ └── privileges.yml # Привилегии
+│   └── privileges.yml          # Привилегии FCase
 ├── integrations/
-│ └── integrations.yml # Интеграции с плагинами
+│   └── integrations.yml        # Интеграции с плагинами
 ├── brand/
-│ └── brand.yml # Информация в F3
+│   └── brand.yml               # F3 Brand
 ├── automessages/
-│ └── automessages.yml # Автосообщения в чат
+│   └── automessages.yml        # Автосообщения в чат
 ├── bossbar/
-│ └── bossbar.yml # Автосообщения в BossBar
+│   └── bossbar.yml             # Автосообщения в BossBar
 ├── commands/
-│ ├── fcore.yml # /fcore
-│ ├── gmallow.yml # /gmallow
-│ ├── servertp.yml # /servertp
-│ ├── jump.yml # /jump
-│ ├── hub.yml # /hub
-│ ├── check.yml # /check
-│ ├── arror.yml # /arror
-│ ├── stand.yml # /stand
-│ ├── prefix.yml # /prefix
-│ ├── stiker.yml # /stiker
-│ └── custom/
-│ └── example.yml # Пример кастомной команды
+│   ├── fcore.yml               # /fcore
+│   ├── gmallоw.yml             # /gmallow
+│   ├── servertp.yml            # /servertp
+│   ├── jump.yml                # /jump
+│   ├── hub.yml                 # /hub
+│   ├── check.yml               # /check
+│   ├── arror.yml               # /arror
+│   ├── stand.yml               # /stand
+│   ├── prefix.yml              # /prefix
+│   ├── stiker.yml              # /stiker
+│   └── custom/
+│       └── example.yml         # Пример кастомной команды
 ├── stands/
-│ ├── stands.yml # Список стендов
-│ ├── models/ # Структура (частицы) стендов
-│ └── moon.yml # Стенд в виде луны
-│ └── pentagram.yml # Стенд в виде пентаграмы
-│ └── raiden.yml # Стенд в виде стенда Райден (Genshin Impact)[https://genshin.hoyoverse.com]
+│   ├── stands.yml              # Список стендов
+│   └── models/                 # Структура (частицы) стендов
 └── stickers/
-└── roblox.yml # Стикер Roblox (Работает неккоректно!)
+    └── roblox.yml              # Стикер Roblox
 
 **Статус серверов и онлайн:**
 
