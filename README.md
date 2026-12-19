@@ -2,44 +2,6 @@
 
 **FCore** - много функциональный плагин для Minecraft-серверов (Paper/Spigot). Он включает в себя Автосообщения(automessages), Некоторую информацию в F3(brand), Сообщения в Босс-бар(bossbar), Интеграции к некоторым плагинам(integrations), Система привилегий(privileges), Кастомные команды(commands), Стенды(stands), Стикеры(stikers).
 
-# Структура
-
-plugins/FCore/
-├── config.yml                  # Основной конфиг
-├── lang/
-│   ├── ru.yml                  # Русский язык
-│   └── en.yml                  # Английский язык
-├── privileges/
-│   └── privileges.yml          # Привилегии FCase
-├── integrations/
-│   └── integrations.yml        # Интеграции с плагинами
-├── brand/
-│   └── brand.yml               # F3 Brand
-├── automessages/
-│   └── automessages.yml        # Автосообщения в чат
-├── bossbar/
-│   └── bossbar.yml             # Автосообщения в BossBar
-├── commands/
-│   ├── fcore.yml               # /fcore
-│   ├── gmallоw.yml             # /gmallow
-│   ├── servertp.yml            # /servertp
-│   ├── jump.yml                # /jump
-│   ├── hub.yml                 # /hub
-│   ├── check.yml               # /check
-│   ├── arror.yml               # /arror
-│   ├── stand.yml               # /stand
-│   ├── prefix.yml              # /prefix
-│   ├── stiker.yml              # /stiker
-│   └── custom/
-│       └── example.yml         # Пример кастомной команды
-├── stands/
-│   ├── stands.yml              # Список стендов
-│   └── models/                 # Структура (частицы) стендов
-└── stickers/
-    └── roblox.yml              # Стикер Roblox
-
-# Статус серверов и онлайн:
-
 | Плейсхолдеры |  |
 | :--- | :--- |
 | **%fcore_online_<сервер>%** | Реальный онлайн сервера |
