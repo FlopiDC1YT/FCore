@@ -4,7 +4,7 @@
 
 **Структура плагина:**
 
-FCore
+plugins/FCore/
 ├── config.yml                  # Основной конфиг
 ├── lang/
 │   ├── ru.yml                  # Русский язык
