@@ -5,10 +5,10 @@
 **Структура плагина:**
 
 plugins/FCore/
-├── config.yml                  # Основной конфиг
-├── lang/
-│   ├── ru.yml                  # Русский язык
-│   └── en.yml                  # Английский язык
+├── config.yml                  # Основной конфиг\n
+├── lang/\n
+│   ├── ru.yml                  # Русский язык\n
+│   └── en.yml                  # Английский язык\n
 ├── privileges/
 │   └── privileges.yml          # Привилегии FCase
 ├── integrations/
